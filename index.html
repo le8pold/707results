@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Résultats</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #ffffff;
+            color: #000000;
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+            line-height: 1.6;
+        }
+
+        h1 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            margin-bottom: 40px;
+            text-transform: uppercase;
+        }
+
+        .search-container {
+            margin-bottom: 30px;
+        }
+
+        input[type="text"] {
+            width: 100%;
+            padding: 10px 0;
+            border: none;
+            border-bottom: 1px solid #000000;
+            font-size: 1rem;
+            outline: none;
+            background: transparent;
+            font-family: inherit;
+        }
+
+        input[type="text"]::placeholder {
+            color: #888888;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th {
+            text-align: left;
+            font-weight: 600;
+            padding: 12px 0;
+            border-bottom: 2px solid #000000;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        td {
+            padding: 12px 0;
+            border-bottom: 1px solid #e5e5e5;
+            font-size: 0.95rem;
+        }
+
+        tr:last-child td {
+            border-bottom: 1px solid #000000;
+        }
+
+        .nom {
+            font-weight: 600;
+        }
+
+        .resultat {
+            color: #000000;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Résultats d'Examen</h1>
+
+    <div class="search-container">
+        <input type="text" id="searchInput" onkeyup="filterTable()" placeholder="Rechercher un nom ou un prénom...">
+    </div>
+
+    <table id="resultsTable">
+        <thead>
+            <tr>
+                <th style="width: 30%;">Nom</th>
+                <th style="width: 30%;">Prénom</th>
+                <th style="width: 40%;">Résultat</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td class="nom">ADOLPH</td>
+                <td>Alexandra</td>
+                <td class="resultat">Admis Mention Bien Section européenne - Anglais</td>
+            </tr>
+            <tr>
+                <td class="nom">AGNUS</td>
+                <td>Antoine</td>
+                <td class="resultat">Admis Mention Très Bien</td>
+            </tr>
+            <tr>
+                <td class="nom">BRENNETOT</td>
+                <td>Cécile</td>
+                <td class="resultat">Admis Mention Bien</td>
+            </tr>
+            <tr>
+                <td class="nom">BURAT</td>
+                <td>Nathan</td>
+                <td class="resultat">Admis Mention Assez Bien</td>
+            </tr>
+            <tr>
+                <td class="nom">BUZELE-TIRBAKH</td>
+                <td>Axel</td>
+                <td class="resultat">Admis Mention Bien</td>
+            </tr>
+            <tr>
+                <td class="nom">CAILLOT</td>
+                <td>Lonis</td>
+                <td class="resultat">Admis Mention Bien</td>
+            </tr>
+            <tr>
+                <td class="nom">CARAUX</td>
+                <td>Augustin</td>
+                <td class="resultat">Admis Mention Bien</td>
+            </tr>
+            <tr>
+                <td class="nom">CHASLES</td>
+                <td>Solenn</td>
+                <td class="resultat">Admis Mention Très Bien, avec félicitations du jury</td>
+            </tr>
+            <tr>
+                <td class="nom">CHAUVET</td>
+                <td>Laure</td>
+                <td class="resultat">Admis</td>
+            </tr>
+            <tr>
+                <td class="nom">CHERIAT</td>
+                <td>Ali</td>
+                <td class="resultat">Admis Mention Bien Section européenne - Anglais</td>
+            </tr>
+            <tr>
+                <td class="nom">DA SILVA</td>
+                <td>Gabriel</td>
+                <td class="resultat">Rattrapages</td>
+            </tr>
+            <tr>
+                <td class="nom">DOUCET-VALIN</td>
+                <td>Camille</td>
+                <td class="resultat">Admis Mention Bien</td>
+            </tr>
+            <tr>
+                <td class="nom">DUBRULLE</td>
+                <td>Romain</td>
+                <td class="resultat">Admis Mention Très Bien</td>
+            </tr>
+            <tr>
+                <td class="nom">FOREL</td>
+                <td>Eliott</td>
+                <td class="resultat">Admis Section européenne - Anglais</td>
+            </tr>
+            <tr>
+                <td class="nom">GALIBAKA</td>
+                <td>Timothée</td>
+                <td class="resultat">Admis Mention Très Bien Section européenne - Anglais</td>
+            </tr>
+            <tr>
+                <td class="nom">GAMEZ</td>
+                <td>Louise</td>
+                <td class="resultat">Admis Mention Bien Section européenne - Anglais</td>
+            </tr>
+            <tr>
+                <td class="nom">HYLTON</td>
+                <td>Leopold</td>
+                <td class="resultat">Admis Mention Assez Bien Section européenne - Anglais</td>
+            </tr>
+            <tr>
+                <td class="nom">JIANG</td>
+                <td>Louanne</td>
+                <td class="resultat">Admis Mention Bien Section européenne - Anglais</td>
+            </tr>
+            <tr>
+                <td class="nom">JOUFFRET</td>
+                <td>Anaïs</td>
+                <td class="resultat">Admis Mention Bien</td>
+            </tr>
+            <tr>
+                <td class="nom">LECONTE</td>
+                <td>Mathilde</td>
+                <td class="resultat">Admis Mention Très Bien</td>
+            </tr>
+            <tr>
+                <td class="nom">LHERIAU</td>
+                <td>Maxens</td>
+                <td class="resultat">Admis</td>
+            </tr>
+            <tr>
+                <td class="nom">LOUBIER</td>
+                <td>Thalice</td>
+                <td class="resultat">Admis Mention Très Bien</td>
+            </tr>
+            <tr>
+                <td class="nom">MAI</td>
+                <td>Nicolas</td>
+                <td class="resultat">Rattrapages</td>
+            </tr>
+            <tr>
+                <td class="nom">MAROIS</td>
+                <td>Clément</td>
+                <td class="resultat">Admis Mention Très Bien, avec félicitations du jury Section européenne - Anglais</td>
+            </tr>
+            <tr>
+                <td class="nom">MILLET</td>
+                <td>Justine</td>
+                <td class="resultat">Admis Mention Bien</td>
+            </tr>
+            <tr>
+                <td class="nom">MONTIER-HILLION</td>
+                <td>Arthur</td>
+                <td class="resultat">Admis Mention Très Bien</td>
+            </tr>
+            <tr>
+                <td class="nom">MULLEMAN</td>
+                <td>Ernest</td>
+                <td class="resultat">Admis Mention Assez Bien</td>
+            </tr>
+            <tr>
+                <td class="nom">NIGNOL</td>
+                <td>Alissa</td>
+                <td class="resultat">Admis Mention Bien</td>
+            </tr>
+            <tr>
+                <td class="nom">PASQUIER</td>
+                <td>Maximilien</td>
+                <td class="resultat">Admis Mention Bien</td>
+            </tr>
+            <tr>
+                <td class="nom">PIGOREAU</td>
+                <td>Lucas</td>
+                <td class="resultat">Admis Mention Assez Bien</td>
+            </tr>
+            <tr>
+                <td class="nom">POREZ</td>
+                <td>Raphaëlle</td>
+                <td class="resultat">Admis Mention Bien</td>
+            </tr>
+            <tr>
+                <td class="nom">TRAN</td>
+                <td>Carole</td>
+                <td class="resultat">Admis Mention Très Bien</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <script>
+        function filterTable() {
+            const input = document.getElementById("searchInput");
+            const filter = input.value.toUpperCase();
+            const table = document.getElementById("resultsTable");
+            const tr = table.getElementsByTagName("tr");
+
+            for (let i = 1; i < tr.length; i++) {
+                const tdNom = tr[i].getElementsByTagName("td")[0];
+                const tdPrenom = tr[i].getElementsByTagName("td")[1];
+                if (tdNom || tdPrenom) {
+                    const txtValueNom = tdNom.textContent || tdNom.innerText;
+                    const txtValuePrenom = tdPrenom.textContent || tdPrenom.innerText;
+                    if (txtValueNom.toUpperCase().indexOf(filter) > -1 || txtValuePrenom.toUpperCase().indexOf(filter) > -1) {
+                        tr[i].style.display = "";
+                    } else {
+                        tr[i].style.display = "none";
+                    }
+                }
+            }
+        }
+    </script>
+
+</body>
+</html>
